@@ -1,0 +1,21 @@
+:root {
+    --brand: #c0392b;
+    --bgcolor: #eef5ff;
+}
+
+h1,
+h2 {
+    color: var(--brand);
+}
+
+[data-status] {
+    background: var(--bgcolor);
+}
+
+[data-status="open"] .status {
+    background: #d4f5d4;
+}
+
+[data-status="full"] .status {
+    background: #d9d9d9;
+}
